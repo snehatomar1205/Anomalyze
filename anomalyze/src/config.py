@@ -1,0 +1,9 @@
+WINDOW_SIZE = 5
+
+WEIGHTS = {
+    "INFO": 1,
+    "WARN": 3,
+    "ERROR": 5
+}
+
+CONTAMINATION = 0.03
