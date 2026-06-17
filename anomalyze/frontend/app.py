@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-from src.feature_engineering.py import create_features
+from src.feature_engineering import create_features
 from src.models import train_models
 from src.anomaly_detector import get_scores
 from src.alerting import generate_alerts
